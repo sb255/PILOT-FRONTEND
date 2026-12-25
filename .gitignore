@@ -148,3 +148,9 @@ vite.config.ts.timestamp-*
 
 # Turbo Repo
 .turbo
+# Local backups and secrets
+*.backup
+.env.*
+!.env.example
+*.pem
+*.key
