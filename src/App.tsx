@@ -5,9 +5,10 @@ import {
 } from 'react-router-dom'
 
 import Login from './pages/Login'
-
 import Dashboard from './pages/Dashboard'
-
+import ForgotPassword from './pages/ForgotPassword'
+import ResetPassword from './pages/ResetPassword'
+import Register from './pages/Register'
 import ProtectedRoute from './components/ProtectedRoute'
 
 
@@ -16,6 +17,7 @@ function App() {
     return (
 
         <Routes>
+
 
             {/* DEFAULT ROUTE */}
 
@@ -30,7 +32,7 @@ function App() {
             />
 
 
-            {/* PUBLIC ROUTE */}
+            {/* LOGIN ROUTE */}
 
             <Route
                 path="/login"
@@ -38,7 +40,23 @@ function App() {
             />
 
 
-            {/* PROTECTED ROUTE */}
+            {/* FORGOT PASSWORD ROUTE */}
+
+            <Route
+                path="/forgot-password"
+                element={<ForgotPassword />}
+            />
+
+
+            {/* RESET PASSWORD ROUTE */}
+
+            <Route
+                path="/reset-password"
+                element={<ResetPassword />}
+            />
+
+
+            {/* PROTECTED ROUTES */}
 
             <Route element={<ProtectedRoute />}>
 
@@ -48,7 +66,14 @@ function App() {
                 />
 
             </Route>
+      
+	    {/* REGISTER ROUTE */}
 
+	    <Route
+    		     path="/register"
+    		     element={<Register />}
+		/>
+	   
 
             {/* INVALID URL */}
 

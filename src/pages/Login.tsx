@@ -12,6 +12,7 @@ import {
 import {
     useNavigate,
     useLocation,
+    Link,
 } from 'react-router-dom'
 
 import { loginUser } from '../services/authService'
@@ -222,6 +223,23 @@ function Login() {
 
                     </div>
 
+                   
+                    {/* FORGOT PASSWORD LINK */}
+
+		    <div className="text-right">
+
+    			<Link
+       				 to="/forgot-password"
+      				  className="text-sm font-semibold text-indigo-600 hover:underline"
+   			 >
+
+       				 Forgot Password?
+
+    			</Link>
+
+		    </div>
+
+
 
                     {/* LOGIN BUTTON */}
 
@@ -255,6 +273,24 @@ function Login() {
                         </div>
 
                     )}
+
+		{/* SIGN UP LINK */}
+
+			    <p className="mt-8 text-center text-sm text-gray-500">
+
+   				 Don't have an account?{' '}
+
+   			 <Link
+       					 to="/register"
+        			className="font-semibold text-indigo-600 hover:underline"
+   			 >
+
+      			  Sign Up
+
+    			</Link>
+
+			</p>
+
 
                 </form>
 
